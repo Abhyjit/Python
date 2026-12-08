@@ -1,0 +1,34 @@
+Data Collections
+
+1. A list is an ordered and changeable collection written in [], it allows duplicates and indexing.
+Common methods are append(), insert(), remove(), pop(), sort(), reverse() and len() for length.
+
+2. A tuple is an ordered collection written in () that cannot be changed after creating (immutable).
+Unlike list it has only count() and index() methods, its faster and used for fixed data.
+
+3. A set is an unordered collection of unique items written in {}, no duplicates and no indexing.
+Set operations are union (|), intersection (&), difference (-) and symmetric difference (^).
+
+4. A dictionary stores data as key : value pairs in {}, keys must be unique and its changeable.
+Common methods are get(), keys(), values(), items(), update() and pop().
+
+5. List is ordered and changeable, tuple is ordered but not changeable, set is unordered with unique values.
+Dictionary stores key value pairs and values are accessed using keys instead of index.
+
+
+OOP Concepts
+
+6. OOP is a way of programming using classes and objects to model real world things.
+Advantages are code reuse, security and easy maintenance, main principles are encapsulation, inheritance, polymorphism and abstraction.
+
+7. A class is a blueprint or template and an object is a real instance created from that class.
+eg. Car is a class and c1 = Car("Toyota") is an object, one class can create many objects.
+
+8. Inheritance is when a child class gets the properties and methods of a parent class.
+Types are single, multiple, multilevel, hierarchical and hybrid inheritance.
+
+9. Polymorphism means same method name doing different things, method overriding is child class redefining parent method.
+Operator overloading is same operator working differently like + for numbers and strings, duck typing means object type doesnt matter only the method matters.
+
+10. Encapsulation is hiding data inside a class using private variables like self.__salary, abstraction is hiding implementation and showing only needed features.
+eg. encapsulation protects bank balance from direct access, abstraction is like using ABC class where we only know what a method does not how.
