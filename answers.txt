@@ -1,0 +1,62 @@
+Section A
+
+1. for loop is used when we know how many times the loop should run, like using range() or a list.
+while loop runs as long as the condition is true, used when we dont know the number of times.
+
+2. break stops the loop completely and comes out of it.
+continue skips the current iteration and moves to the next one.
+
+3. A list is an ordered and changeable collection of items written in [], it allows duplicates.
+append() adds item at end eg. a.append(5), remove() deletes an item eg. a.remove(5)
+
+4. List is written in [] and can be changed (mutable), it has many methods.
+Tuple is written in () and cannot be changed after creating (immutable), it is faster than list.
+
+5. Set stores only unique values without any order and we cant access using index, eg {1,2,3}.
+Dictionary stores data as key : value pairs and we access values using keys, eg {"name":"abhy"}.
+
+
+Section B
+
+6.
+even = 0
+odd = 0
+for i in range(10):
+    n = int(input("Enter a number: "))
+    if n % 2 == 0:
+        even = even + 1
+    else:
+        odd = odd + 1
+print("Even count:", even)
+print("Odd count:", odd)
+
+
+7.
+password = "abhy123"
+count = 0
+while count < 3:
+    p = input("Enter password: ")
+    if p == password:
+        print("Login Successful")
+        break
+    else:
+        print("wrong password")
+        count = count + 1
+if count == 3:
+    print("Login Failed")
+
+
+8.
+nums = []
+for i in range(5):
+    n = int(input("Enter number: "))
+    nums.append(n)
+
+print("Largest:", max(nums))
+print("Smallest:", min(nums))
+print("Sum:", sum(nums))
+
+print("Even numbers:")
+for n in nums:
+    if n % 2 == 0:
+        print(n)
